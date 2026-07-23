@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhojan — Food Delivered Fast</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="#">Bhojan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how">How it works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li class="nav-item"><a class="btn btn-danger rounded-pill px-4" href="#order">Order Now</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="badge bg-danger-subtle text-danger fw-semibold mb-3">Delivering in 25 minutes or less</span>
+          <h1 class="display-4 fw-bold mb-3">Your favorite meals, at your door.</h1>
+          <p class="lead text-muted mb-4">Order from 200+ local restaurants and get it delivered hot, fresh, and fast — track every step from kitchen to doorstep.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="#order" class="btn btn-danger btn-lg rounded-pill px-4">Order Now</a>
+            <a href="#menu" class="btn btn-outline-secondary btn-lg rounded-pill px-4">Browse Menu</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-art rounded-4 shadow d-flex align-items-center justify-content-center">
+            <span class="display-1">🍜</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Stats strip -->
+  <section class="bg-danger text-white py-4">
+    <div class="container">
+      <div class="row text-center g-3">
+        <div class="col-6 col-md-3">
+          <h3 class="fw-bold">200+</h3>
+          <small>Partner restaurants</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <h3 class="fw-bold">25 min</h3>
+          <small>Average delivery</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <h3 class="fw-bold">4.8★</h3>
+          <small>Average rating</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <h3 class="fw-bold">50k+</h3>
+          <small>Orders delivered</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Popular right now</h2>
+        <p class="text-muted">Hand-picked dishes trending with our community this week.</p>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm menu-card">
+            <div class="menu-thumb d-flex align-items-center justify-content-center">🍕</div>
+            <div class="card-body">
+              <h5 class="card-title">Wood-Fired Margherita</h5>
+              <p class="card-text text-muted small">Fresh mozzarella, basil, San Marzano tomatoes.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold">₹299</span>
+                <button class="btn btn-sm btn-outline-danger rounded-pill">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm menu-card">
+            <div class="menu-thumb d-flex align-items-center justify-content-center">🍔</div>
+            <div class="card-body">
+              <h5 class="card-title">Smoky BBQ Burger</h5>
+              <p class="card-text text-muted small">Charbroiled patty, smoked cheddar, house sauce.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold">₹249</span>
+                <button class="btn btn-sm btn-outline-danger rounded-pill">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm menu-card">
+            <div class="menu-thumb d-flex align-items-center justify-content-center">🍣</div>
+            <div class="card-body">
+              <h5 class="card-title">Signature Sushi Platter</h5>
+              <p class="card-text text-muted small">Chef's selection of eight seasonal rolls.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold">₹449</span>
+                <button class="btn btn-sm btn-outline-danger rounded-pill">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">How it works</h2>
+      </div>
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="step-icon mx-auto mb-3">1</div>
+          <h5>Choose a restaurant</h5>
+          <p class="text-muted small">Browse menus from local kitchens near you.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="step-icon mx-auto mb-3">2</div>
+          <h5>Place your order</h5>
+          <p class="text-muted small">Customize your meal and check out in seconds.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="step-icon mx-auto mb-3">3</div>
+          <h5>Track it live</h5>
+          <p class="text-muted small">Watch your order move from kitchen to your door.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">What people are saying</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-3">
+            <p class="text-muted">"Consistently fast, and the tracking is spot on every time."</p>
+            <strong>— Priya S.</strong>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-3">
+            <p class="text-muted">"Great range of restaurants. My go-to for weeknight dinners."</p>
+            <strong>— Rahul K.</strong>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-3">
+            <p class="text-muted">"Food always arrives hot. Packaging is thoughtful too."</p>
+            <strong>— Meera T.</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="order" class="py-5 bg-danger text-white text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-3">Hungry already?</h2>
+      <p class="mb-4">Enter your address and see what's delivering near you right now.</p>
+      <form class="row justify-content-center g-2">
+        <div class="col-auto">
+          <input type="text" class="form-control form-control-lg" placeholder="Enter your delivery address">
+        </div>
+        <div class="col-auto">
+          <button type="submit" class="btn btn-light btn-lg fw-semibold text-danger">Find Food</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light py-4">
+    <div class="container text-center small">
+      <p class="mb-0">&copy; 2026 Bhojan. Built for practice — not a real delivery service.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
